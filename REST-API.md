@@ -141,13 +141,13 @@ bidList|List|true|卖方深度信息
         "errMsg":"SUCCESS"
     },
     "date":1510649131,    // 时间戳
-    "askList":[
+    "buyList":[
         [
             0.4,   // 挂单价
             1      // 挂单量
         ]
     ],
-    "bidList":[
+    "sellList":[
         [
             0.6,
             1
